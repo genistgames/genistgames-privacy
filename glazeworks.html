@@ -7,10 +7,10 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid 
 footer{margin-top:40px;color:#5d6170;font-size:14px}</style></head>
 <body><main>
 <h1>Glazeworks Privacy Policy</h1>
-<p class="meta">Developer: Genist Games · Contact: <a href="mailto:genistgames@gmail.com">genistgames@gmail.com</a><br>Applies to the Android app <code>com.genistgames.glazeworks</code> · Last updated: November 15, 2026</p>
+<p class="meta">Developer: Genist Games · Contact: <a href="mailto:genistgames@gmail.com">genistgames@gmail.com</a><br>Applies to the Android app <code>com.genistgames.glazeworks</code> · Last updated: December 7, 2026</p>
 
 <h2>Summary</h2>
-<p>Glazeworks is a single-player puzzle game. It has no accounts, no sign-in, no chat and no in-app purchases. Your game progress stays on your device. The game shows ads through Google AdMob (Google Mobile Ads SDK), which collects certain device data as described below.</p>
+<p>Glazeworks is a single-player puzzle game. It has no accounts, no sign-in, no chat and no in-app purchases. Your game progress stays on your device. The game shows ads from Unity Ads through Unity LevelPlay (Unity Technologies), which collect certain device data as described below. In the EEA, the UK and Switzerland no ad service is started unless you agree.</p>
 
 <h2>Data stored by the game on your device</h2>
 <ul>
@@ -29,29 +29,37 @@ footer{margin-top:40px;color:#5d6170;font-size:14px}</style></head>
 <li><strong>Send feedback:</strong> opens your email app with a draft to genistgames@gmail.com that contains the app version and Android version. Nothing is sent unless you send the email. If you do, we receive your email address and what you write, use them only to reply and to improve the game, and delete them on request.</li>
 </ul>
 
-<h2>Advertising (Google AdMob)</h2>
+<h2>Advertising (Unity Ads through Unity LevelPlay)</h2>
 <p>The game shows two kinds of ads:</p>
 <ul>
 <li><strong>Rewarded ads</strong>, only when you choose to watch one — for example "Second Wind" (extra tiles after a failed order) or a free workshop reroll. The reward is given only when the ad network confirms that the ad was watched.</li>
 <li><strong>Interstitial ads</strong>, occasionally, at natural breaks, such as the end of a run or the end of a commission. They are frequency-limited and are not shown during your first games.</li>
 </ul>
-<p>To serve and measure ads, the Google Mobile Ads SDK automatically collects and shares the following data with Google, according to Google's published disclosure:</p>
-<table><tr><th>Data</th><th>Examples</th><th>Purposes (per Google)</th></tr>
-<tr><td>IP address</td><td>Can be used to estimate the general location of the device</td><td rowspan="4">Advertising, analytics, fraud prevention</td></tr>
-<tr><td>User product interactions</td><td>App launches, taps, ad video views</td></tr>
-<tr><td>Diagnostic information</td><td>App launch time, hang rate, energy usage</td></tr>
-<tr><td>Device and account identifiers</td><td>Android advertising ID, app set ID and, where applicable, other identifiers related to signed-in accounts on the device</td></tr></table>
-<p>Google states that this data is encrypted in transit using TLS. Google's processing is governed by its own policies:</p>
+<p>Ads are delivered by <strong>Unity LevelPlay</strong>, Unity's ad mediation service, which picks an ad from the ad sources enabled for the game: <strong>Unity Ads</strong> and, where enabled, ironSource Ads (both operated by Unity Technologies). The ad SDKs are part of the app; Genist Games does not receive the data they collect.</p>
+<p>According to Unity's published Google Play data disclosures for the Unity Ads and Unity LevelPlay SDKs, they collect and share the following data:</p>
+<table><tr><th>Data</th><th>Examples</th><th>Purposes (per Unity)</th></tr>
+<tr><td>Approximate location</td><td>Estimated from your IP address (no GPS, no location permission)</td><td>Advertising, analytics, app functionality, fraud prevention, security and compliance</td></tr>
+<tr><td>Device or other identifiers</td><td>Android advertising ID, app set ID, identifiers created by the ad SDKs</td><td>Advertising, analytics, app functionality, fraud prevention, security and compliance</td></tr>
+<tr><td>Personal identifiers</td><td>Listed by Unity Ads for operating the ad service (no name, email address, phone number or postal address)</td><td>App functionality</td></tr>
+<tr><td>App activity</td><td>Views of and taps in ads (only during the ad, not during gameplay); app usage times, used to measure retention</td><td>Advertising, analytics, fraud prevention, security and compliance</td></tr>
+<tr><td>App diagnostics</td><td>Technical information about how the ad SDKs run</td><td>App functionality, analytics</td></tr>
+<tr><td>Purchase history</td><td>Listed by Unity Ads for apps that sell items. This game has no in-app purchases.</td><td>Advertising, analytics</td></tr></table>
+<p>Unity states that this data is encrypted in transit and that users can ask for it to be deleted. Unity's processing is governed by its own policies:</p>
 <ul>
-<li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
-<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-<li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a></li>
+<li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a></li>
+<li><a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a></li>
+<li><a href="https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety">Unity Ads data disclosure for Google Play</a></li>
+<li><a href="https://docs.unity.com/en-us/grow/levelplay/platform/legal-resources/google-data-safety-questionnaire">Unity LevelPlay data disclosure for Google Play</a></li>
 </ul>
 
 <h2>Consent and your choices</h2>
 <ul>
-<li><strong>EEA, UK and Switzerland:</strong> where required, the game shows Google's consent form (User Messaging Platform) before ads are requested. You can review or change your choice at any time in <em>Settings → Privacy choices (ads)</em>.</li>
-<li><strong>Android settings:</strong> you can reset or delete your advertising ID and opt out of ad personalisation in your device settings (for example Settings → Privacy → Ads, or Settings → Google → Ads, depending on the device).</li>
+<li><strong>EEA, UK and Switzerland:</strong> before any ad service is started, the game asks for your consent with two equal choices, <em>Accept</em> and <em>Decline</em>. If you decline, the ad SDK is not started, no ads are loaded and nothing is sent to ad services; the game stays fully playable and only the optional ad bonuses are unavailable. If you accept, your choice is passed to Unity LevelPlay, which passes it on to the ad sources. You can change your choice at any time in <em>Settings → Privacy choices (ads)</em>; if you withdraw consent, the game tells the ad SDK and stops requesting and showing ads.</li>
+<li><strong>How the game decides:</strong> it only uses information already on your device (SIM and mobile network country, the region of your language setting and your time zone). If any of them points to the EEA, the UK or Switzerland, you are asked. The game does not use your location or look up your IP address.</li>
+<li><strong>United States:</strong> under some US state privacy laws, showing ads based on your personal information can count as a "sale" or "sharing". You can opt out in <em>Settings → Privacy choices (ads) → Do not sell or share</em>. The game then tells Unity LevelPlay about your opt-out every time before the ad SDK starts. Ads still appear but are less relevant.</li>
+<li><strong>Your choices stay on your device</strong> and are removed if you clear the app's storage or uninstall the app (you will be asked again).</li>
+<li><strong>Android settings:</strong> you can reset or delete your advertising ID in your device settings (for example Settings → Privacy → Ads, or Settings → Google → Ads, depending on the device).</li>
+<li><strong>In the ads:</strong> Unity Ads show an information (i) icon that leads to Unity's own privacy information and controls.</li>
 <li>Rewarded ads are always optional. The game is fully playable offline; ads and ad rewards are simply unavailable without a connection.</li>
 </ul>
 
@@ -59,8 +67,9 @@ footer{margin-top:40px;color:#5d6170;font-size:14px}</style></head>
 <ul>
 <li><strong>Internet and network state</strong> — to load ads and detect when the device is offline.</li>
 <li><strong>Vibration</strong> — optional haptic feedback (can be turned off in Settings).</li>
-<li><strong>Advertising ID and Android ad-services permissions</strong> — added by the Google Mobile Ads SDK for advertising, as described above.</li>
-<li><strong>Wake lock / foreground service</strong> — declared by Google libraries used by the ads SDK for background work scheduling; the game itself does not run a foreground service.</li>
+<li><strong>Advertising ID and Android ad services (attribution, topics)</strong> — added by the Unity LevelPlay and Unity Ads SDKs for advertising and ad measurement, as described above.</li>
+<li><strong>Wake lock / foreground service</strong> — declared by Android libraries the ad SDKs use to schedule background work; the game itself does not run a foreground service.</li>
+<li><strong>Run at startup</strong> — declared by the Android background-work library used by the ad SDKs so that scheduled work survives a restart; the game does not start itself.</li>
 </ul>
 <p>The game does not request access to precise location, contacts, camera, microphone, photos or files.</p>
 
@@ -68,10 +77,10 @@ footer{margin-top:40px;color:#5d6170;font-size:14px}</style></head>
 <p>Glazeworks is not directed at children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us and we will help.</p>
 
 <h2>Sale and sharing of personal data</h2>
-<p>Genist Games does not collect, sell or rent your personal data. Data collected by the Google Mobile Ads SDK is processed by Google as described above.</p>
+<p>Genist Games does not sell personal data and does not receive personal data from the ad services. The ad services use data for targeted advertising, which some US state laws treat as a "sale" or "sharing" of personal information; you can opt out as described under <em>Consent and your choices</em>.</p>
 
 <h2>Data retention and deletion</h2>
-<p>Game data on your device remains until you reset it, clear the app's storage or uninstall the app. Genist Games holds no copy. For data processed by Google for advertising, use Google's controls linked above or your device's ad settings.</p>
+<p>Game data on your device remains until you reset it, clear the app's storage or uninstall the app. Genist Games holds no copy. For data processed by Unity for advertising, see Unity's privacy policies linked above, use the information (i) icon in the ads or your device's ad settings.</p>
 
 <h2>Changes to this policy</h2>
 <p>If we change how the game handles data (for example, by adding a new service), we will update this page and the "Last updated" date before the change is released.</p>
